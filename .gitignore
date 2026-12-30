@@ -1,0 +1,17 @@
+# 本地采集数据（含 UGC 正文/评论、原始响应、临时鉴权 token）
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 凭据与本地配置
+.env
+.env.*
+cookies*.json
+*xhs_cookies*
+*.cookie
+*.log
